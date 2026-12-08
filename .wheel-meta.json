@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1138,
+  "structure": "umbrella",
+  "slug": "unfairdismissallawyersaustralia-104",
+  "project": "unfair-dismissal-lawyers-what-to-expect-f3b1999e42cc16d85658c7d",
+  "parent_t1_ref": "unfairdismissallawyersaustralia-151",
+  "node_role": "feeder",
+  "money_target": "unfairdismissallawyersaustralia.com.au",
+  "primary_kw": "unfair dismissal lawyers what to expect",
+  "intended_url": "https://aumedia.neocities.org/unfair-dismissal-lawyers-what-to-expect-f3b1999e42cc16d85658c7d/",
+  "tier": "T2",
+  "writeback_nonce": "a05fe1509ae8589a",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/unfairdismissallawyersaustralia-151/",
+      "anchor": "Unfair Dismissal Lawyers: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
